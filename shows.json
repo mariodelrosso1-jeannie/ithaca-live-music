@@ -1,59 +1,5 @@
 [
   {
-    "band": "Mark Nanni",
-    "venue": "Ventosa Vineyards",
-    "date": "2026-11-25",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.ventosavineyards.com/events"
-  },
-  {
-    "band": "Mathis Haug",
-    "venue": "Two Goats Brewing",
-    "date": "2026-11-20",
-    "time": "5:00 PM",
-    "genre": "Blues/Folk/Country",
-    "price": "Free",
-    "link": "https://twogoatsbrewing.com/music-events"
-  },
-  {
-    "band": "Stratcat Willie and the Strays",
-    "venue": "Two Goats Brewing",
-    "date": "2026-11-21",
-    "time": "5:00 PM",
-    "genre": "Blues",
-    "price": "Free",
-    "link": "https://twogoatsbrewing.com/music-events"
-  },
-  {
-    "band": "Technicolor Trailer Park",
-    "venue": "Two Goats Brewing",
-    "date": "2026-11-27",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://twogoatsbrewing.com/music-events"
-  },
-  {
-    "band": "Doc Possum Duo",
-    "venue": "Two Goats Brewing",
-    "date": "2026-11-28",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://twogoatsbrewing.com/music-events"
-  },
-  {
-    "band": "Cisco PL Duo",
-    "venue": "Two Goats Brewing",
-    "date": "2026-12-04",
-    "time": "5:00 PM",
-    "genre": "Soul/Blues/Rock",
-    "price": "Free",
-    "link": "https://twogoatsbrewing.com/music-events"
-  },
-  {
     "band": "Oliver Burdo",
     "venue": "Two Goats Brewing",
     "date": "2026-12-11",
@@ -72,24 +18,6 @@
     "link": "https://twogoatsbrewing.com/music-events"
   },
   {
-    "band": "Brett Beardslee",
-    "venue": "Two Goats Brewing",
-    "date": "2026-12-18",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://twogoatsbrewing.com/music-events"
-  },
-  {
-    "band": "Sing Trece",
-    "venue": "Two Goats Brewing",
-    "date": "2026-12-05",
-    "time": "5:00 PM",
-    "genre": "Soul/R&B/Funk",
-    "price": "Free",
-    "link": "https://twogoatsbrewing.com/music-events"
-  },
-  {
     "band": "Notorious Stringbusters",
     "venue": "Two Goats Brewing",
     "date": "2026-12-19",
@@ -97,51 +25,6 @@
     "genre": "Bluegrass",
     "price": "Free",
     "link": "https://twogoatsbrewing.com/music-events"
-  },
-  {
-    "band": "The Weight Band",
-    "venue": "Homer Center for the Arts",
-    "date": "2026-11-20",
-    "time": "8:00 PM",
-    "genre": "Rock/Americana",
-    "price": "Ticketed - see Details",
-    "link": "https://www.bandsintown.com/v/10018890-center-for-the-arts-of-homer"
-  },
-  {
-    "band": "Eilen Jewell",
-    "venue": "Homer Center for the Arts",
-    "date": "2026-11-21",
-    "time": "8:00 PM",
-    "genre": "Americana",
-    "price": "Ticketed - see Details",
-    "link": "https://www.bandsintown.com/v/10018890-center-for-the-arts-of-homer"
-  },
-  {
-    "band": "Little Georgie and the Shuffling Hungarians",
-    "venue": "Homer Center for the Arts",
-    "date": "2026-11-28",
-    "time": "8:00 PM",
-    "genre": "Blues/Rock",
-    "price": "Ticketed - see Details",
-    "link": "https://www.bandsintown.com/v/10018890-center-for-the-arts-of-homer"
-  },
-  {
-    "band": "Livingston Taylor",
-    "venue": "Homer Center for the Arts",
-    "date": "2026-12-03",
-    "time": "8:00 PM",
-    "genre": "Folk",
-    "price": "Ticketed - see Details",
-    "link": "https://www.bandsintown.com/v/10018890-center-for-the-arts-of-homer"
-  },
-  {
-    "band": "The Slambovian Circus of Dreams",
-    "venue": "Homer Center for the Arts",
-    "date": "2026-12-05",
-    "time": "8:00 PM",
-    "genre": "Glam-Folk",
-    "price": "Ticketed - see Details",
-    "link": "https://www.bandsintown.com/v/10018890-center-for-the-arts-of-homer"
   },
   {
     "band": "Welcome To Night Vale",
@@ -261,33 +144,6 @@
     "link": "https://www.bandsintown.com/v/10018890-center-for-the-arts-of-homer"
   },
   {
-    "band": "Pocket Bandits",
-    "venue": "Hopshire Farm and Brewery",
-    "date": "2026-11-20",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://hopshire.com/hopshire-events/"
-  },
-  {
-    "band": "John Lamanna",
-    "venue": "Montezuma Winery",
-    "date": "2026-11-20",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free (tastings extra)",
-    "link": "https://cayugawinetrail.com/events/winery-events/11-20-2026"
-  },
-  {
-    "band": "Jon Lamanna",
-    "venue": "Ventosa Vineyards",
-    "date": "2026-12-02",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.ventosavineyards.com/events"
-  },
-  {
     "band": "Just Joe",
     "venue": "Ventosa Vineyards",
     "date": "2026-12-09",
@@ -369,33 +225,6 @@
     "link": "https://www.ventosavineyards.com/events"
   },
   {
-    "band": "Backbeat Rewind",
-    "venue": "Ryan Vineyards",
-    "date": "2026-11-21",
-    "time": "3:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.ryanvineyards.com/upcoming-events"
-  },
-  {
-    "band": "John Simon & Der Walters",
-    "venue": "Homer Phillips Free Library",
-    "date": "2026-11-20",
-    "time": "1:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://johnsimonmusic.com/calendar"
-  },
-  {
-    "band": "John Simon & Friends (Busking For Justice)",
-    "venue": "Cafe DeWitt (DeWitt Mall)",
-    "date": "2026-12-04",
-    "time": "5:30 PM",
-    "genre": "Live Music",
-    "price": "Free (benefit for Ithaca Welcomes Immigrants)",
-    "link": "https://johnsimonmusic.com/calendar"
-  },
-  {
     "band": "Louiston",
     "venue": "Stone Bend Farm",
     "date": "2026-12-11",
@@ -421,42 +250,6 @@
     "genre": "Live Music",
     "price": "See Details",
     "link": "https://www.stonebend.com/about-3-1"
-  },
-  {
-    "band": "Because Dinosaurs (Alex Forbes, Ted Williams, Carey Eidel) (Sunday Music Series)",
-    "venue": "Auburn Public Theater",
-    "date": "2026-11-22",
-    "time": "4:00 PM",
-    "genre": "Live Music",
-    "price": "Ticketed",
-    "link": "https://www.auburnpublictheater.org/events/sunday-music-series-because-dinosaurs"
-  },
-  {
-    "band": "Kansas",
-    "venue": "del Lago Resort & Casino",
-    "date": "2026-11-21",
-    "time": "8:00 PM",
-    "genre": "Rock",
-    "price": "Ticketed",
-    "link": "https://dellagoresort.com/entertainment/"
-  },
-  {
-    "band": "Terri Clark: It's Christmas... Cheers!",
-    "venue": "del Lago Resort & Casino",
-    "date": "2026-12-04",
-    "time": "8:00 PM",
-    "genre": "Country",
-    "price": "Ticketed",
-    "link": "https://dellagoresort.com/entertainment/"
-  },
-  {
-    "band": "FireHouse",
-    "venue": "del Lago Resort & Casino",
-    "date": "2026-12-05",
-    "time": "8:00 PM",
-    "genre": "Rock",
-    "price": "Ticketed",
-    "link": "https://dellagoresort.com/entertainment/"
   },
   {
     "band": "Bad Sneakers - The Music Of Steely Dan & Donald Fagen",
@@ -576,15 +369,6 @@
     "link": "https://dellagoresort.com/entertainment/"
   },
   {
-    "band": "Lone Gonzo (Thanksgiving Eve)",
-    "venue": "Geneva On The Lake",
-    "date": "2026-11-25",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "See listing",
-    "link": "https://flxmusic247.com/"
-  },
-  {
     "band": "Doyle, Ryan & McAuley (A Celtic Christmas)",
     "venue": "First Unitarian Church Society",
     "date": "2026-12-10",
@@ -610,33 +394,6 @@
     "genre": "Folk",
     "price": "$25 advance / $30 door",
     "link": "https://www.nighteaglecafe.org/"
-  },
-  {
-    "band": "Metasequoia, The Notorious Stringbusters, Bob Roberts Calamity & Kitestring (Benefit)",
-    "venue": "Liquid State Brewing Company",
-    "date": "2026-11-21",
-    "time": "7:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.liquidstatebeer.com/event-details-registration/metasequoias-4th-annual-community-food-drive"
-  },
-  {
-    "band": "The Wailin' Jennys",
-    "venue": "State Theatre of Ithaca",
-    "date": "2026-11-20",
-    "time": "8:00 PM",
-    "genre": "Folk",
-    "price": "Ticketed - see Details",
-    "link": "https://stateofithaca.org/events/"
-  },
-  {
-    "band": "Christmas With the Celts",
-    "venue": "State Theatre of Ithaca",
-    "date": "2026-12-05",
-    "time": "7:30 PM",
-    "genre": "Irish/Celtic Folk",
-    "price": "Ticketed - see Details",
-    "link": "https://stateofithaca.org/events/"
   },
   {
     "band": "Béla Fleck: My Bluegrass Heart",
@@ -684,15 +441,6 @@
     "link": "https://stateofithaca.org/events/"
   },
   {
-    "band": "Donna The Buffalo",
-    "venue": "Smith Opera House",
-    "date": "2026-11-20",
-    "time": "8:00 PM",
-    "genre": "Folk/Americana",
-    "price": "Ticketed - see Details",
-    "link": "https://thesmith.org/event-calendar/"
-  },
-  {
     "band": "An Evening With Squirrel Nut Zippers - Christmas Caravan 2026",
     "venue": "Smith Opera House",
     "date": "2026-12-12",
@@ -720,15 +468,6 @@
     "link": "https://www.surf-renegades.com/where-we-re-playing/"
   },
   {
-    "band": "Bob Keefe and the Surf Renegades",
-    "venue": "Fall Street Brewing",
-    "date": "2026-11-28",
-    "time": "5:30 PM",
-    "genre": "Surf Rock",
-    "price": "Free",
-    "link": "https://www.surf-renegades.com/where-we-re-playing/"
-  },
-  {
     "band": "Sons of Cream",
     "venue": "Homer Center for the Arts",
     "date": "2027-04-15",
@@ -736,69 +475,6 @@
     "genre": "Tribute/Rock",
     "price": "Ticketed - see Details",
     "link": "https://center4art.org/concerts-events-calendar/"
-  },
-  {
-    "band": "Crystal Vision",
-    "venue": "Homer Hops",
-    "date": "2026-11-20",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.homerhops.com/calendar"
-  },
-  {
-    "band": "Tailor Made",
-    "venue": "Homer Hops",
-    "date": "2026-11-21",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.homerhops.com/calendar"
-  },
-  {
-    "band": "Thanksgiving Eve with Cherry Holler",
-    "venue": "Homer Hops",
-    "date": "2026-11-25",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.homerhops.com/calendar"
-  },
-  {
-    "band": "The Smoking Loons",
-    "venue": "Homer Hops",
-    "date": "2026-11-27",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.homerhops.com/calendar"
-  },
-  {
-    "band": "Band by the River (Unplugged)",
-    "venue": "Homer Hops",
-    "date": "2026-11-28",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.homerhops.com/calendar"
-  },
-  {
-    "band": "Mike Aiken and Pat Nadge",
-    "venue": "Homer Hops",
-    "date": "2026-12-04",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.homerhops.com/calendar"
-  },
-  {
-    "band": "Clint Bush",
-    "venue": "Homer Hops",
-    "date": "2026-12-05",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.homerhops.com/calendar"
   },
   {
     "band": "Date Night Duo",
@@ -835,87 +511,6 @@
     "genre": "Live Music",
     "price": "See Details",
     "link": "https://www.homerhops.com/calendar"
-  },
-  {
-    "band": "Jim E Leggs Trio",
-    "venue": "Ryan Vineyards",
-    "date": "2026-12-05",
-    "time": "3:30 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.ryanvineyards.com/upcoming-events"
-  },
-  {
-    "band": "Vinyl Roots",
-    "venue": "Scale House Brewery",
-    "date": "2026-11-20",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.scalehousebrews.com/events"
-  },
-  {
-    "band": "The Grooves!",
-    "venue": "Scale House Brewery",
-    "date": "2026-11-21",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.scalehousebrews.com/events"
-  },
-  {
-    "band": "Bobby Rowe",
-    "venue": "Scale House Brewery",
-    "date": "2026-11-25",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.scalehousebrews.com/events"
-  },
-  {
-    "band": "Jon Lamanna",
-    "venue": "Scale House Brewery",
-    "date": "2026-11-27",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.scalehousebrews.com/events"
-  },
-  {
-    "band": "The Sorters",
-    "venue": "Scale House Brewery",
-    "date": "2026-11-28",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.scalehousebrews.com/events"
-  },
-  {
-    "band": "Sam Nitsch",
-    "venue": "Scale House Brewery",
-    "date": "2026-11-29",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.scalehousebrews.com/events"
-  },
-  {
-    "band": "Greg Neff",
-    "venue": "Scale House Brewery",
-    "date": "2026-12-02",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.scalehousebrews.com/events"
-  },
-  {
-    "band": "Miller & The Other Sinners",
-    "venue": "Scale House Brewery",
-    "date": "2026-12-04",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.scalehousebrews.com/events"
   },
   {
     "band": "Gillmuir Girls",
@@ -999,15 +594,6 @@
     "link": "https://stateofithaca.org/events/"
   },
   {
-    "band": "Public Water Supply",
-    "venue": "Liquid State Brewing Company",
-    "date": "2026-11-20",
-    "time": "7:00 PM",
-    "genre": "Indie",
-    "price": "$10-$20 sliding scale",
-    "link": "https://www.liquidstatebeer.com/event-details-registration/public-water-supply"
-  },
-  {
     "band": "Bob Keefe and the Surf Renegades (Surfin' With Santa Show)",
     "venue": "NYS Equal Rights Heritage Center",
     "date": "2026-12-13",
@@ -1015,15 +601,6 @@
     "genre": "Surf Rock",
     "price": "See Details",
     "link": "https://www.surf-renegades.com/where-we-re-playing/"
-  },
-  {
-    "band": "Trevor Hall",
-    "venue": "Homer Center for the Arts",
-    "date": "2026-12-04",
-    "time": "8:00 PM",
-    "genre": "Folk",
-    "price": "Ticketed - see Details",
-    "link": "https://center4art.org/concerts-events-calendar/"
   },
   {
     "band": "Larry Campbell & Teresa Williams",
@@ -1098,33 +675,6 @@
     "link": "https://www.tixr.com/groups/center4art/events/big-big-train-the-woodcut-other-stories-usa-tour-211951"
   },
   {
-    "band": "Pelotones Trio",
-    "venue": "South Hill Cider",
-    "date": "2026-11-19",
-    "time": "5:30 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.southhillcider.com/events"
-  },
-  {
-    "band": "MAQ",
-    "venue": "South Hill Cider",
-    "date": "2026-11-28",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.southhillcider.com/events"
-  },
-  {
-    "band": "Hank Roberts & Chad Lieberman (Community Concert Series)",
-    "venue": "South Hill Cider",
-    "date": "2026-12-05",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Donation suggested",
-    "link": "https://www.southhillcider.com/events"
-  },
-  {
     "band": "Sim Redmond Trio",
     "venue": "South Hill Cider",
     "date": "2026-12-12",
@@ -1137,7 +687,7 @@
     "band": "Max Moses",
     "venue": "South Hill Cider",
     "date": "2026-12-19",
-    "time": "6:00 PM",
+    "time": "5:30 PM",
     "genre": "Live Music",
     "price": "See Details",
     "link": "https://www.southhillcider.com/events"
@@ -1179,24 +729,6 @@
     "link": "https://hopshire.com/hopshire-events/"
   },
   {
-    "band": "David Graybeard Band",
-    "venue": "Hopshire Farm and Brewery",
-    "date": "2026-11-27",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://hopshire.com/event/live-music-dgb/2026-11-27/"
-  },
-  {
-    "band": "The Elderly Brothers",
-    "venue": "Hopshire Farm and Brewery",
-    "date": "2026-12-04",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://hopshire.com/event/elderly-brothers/2026-12-04/"
-  },
-  {
     "band": "Louiston",
     "venue": "Hopshire Farm and Brewery",
     "date": "2027-01-29",
@@ -1204,51 +736,6 @@
     "genre": "Live Music",
     "price": "Free",
     "link": "https://hopshire.com/event/live-music-louiston/"
-  },
-  {
-    "band": "FAR Trio",
-    "venue": "Grist Iron Brewing Company",
-    "date": "2026-11-20",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.gristironbrewing.com/events-live-music/rnxs2cc2hb2xs26lb8b5pp9hhr9jym"
-  },
-  {
-    "band": "JAY",
-    "venue": "Grist Iron Brewing Company",
-    "date": "2026-11-28",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.gristironbrewing.com/events-live-music/x26swyat6c5k48awplpnsynr9m4ysz"
-  },
-  {
-    "band": "FAR Trio",
-    "venue": "Grist Iron Brewing Company",
-    "date": "2026-12-04",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.gristironbrewing.com/events-live-music/cp2bjzzpdg4rpe2yy6n8ez6jd3srtc"
-  },
-  {
-    "band": "Frank Raponi",
-    "venue": "Grist Iron Brewing Company",
-    "date": "2026-12-05",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.gristironbrewing.com/events-live-music"
-  },
-  {
-    "band": "LOVEDAY & the SOIREE (with special guests)",
-    "venue": "Stone Bend Farm",
-    "date": "2026-11-20",
-    "time": "See Schedule",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.stonebend.com/about-3-1"
   },
   {
     "band": "Edgar Meyer, George Meyer & Mike Marshall",
@@ -1269,19 +756,10 @@
     "link": "https://thesmith.org/events-list/michael-mayo/"
   },
   {
-    "band": "Rosie Newton, Oona & James Stringband Party",
-    "venue": "South Hill Cider",
-    "date": "2026-11-27",
-    "time": "6:00 PM",
-    "genre": "Folk",
-    "price": "See Details",
-    "link": "https://www.southhillcider.com/events"
-  },
-  {
     "band": "Cielle (Cielle Trio)",
     "venue": "South Hill Cider",
     "date": "2026-12-11",
-    "time": "6:00 PM",
+    "time": "5:30 PM",
     "genre": "Live Music",
     "price": "See Details",
     "link": "https://www.southhillcider.com/events"
@@ -1294,15 +772,6 @@
     "genre": "Live Music",
     "price": "See Details",
     "link": "https://www.southhillcider.com/events"
-  },
-  {
-    "band": "Gerard Burke",
-    "venue": "Solera Tap House",
-    "date": "2026-12-04",
-    "time": "6:00 PM",
-    "genre": "Blues",
-    "price": "Free",
-    "link": "https://flxmusic247.com/"
   },
   {
     "band": "The Downtown Men (Billy Joel Tribute)",
@@ -1332,42 +801,6 @@
     "link": "https://www.stonebend.com/event-details/the-small-kings-at-stone-bend-farm-w-ded-ballz"
   },
   {
-    "band": "Robin Burnett & Abby Lane (Thanksgiving Eve Party)",
-    "venue": "Lucky Hare Bar & Grill (Watkins Glen)",
-    "date": "2026-11-25",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.luckyharebrewing.com/watkins-glen/annual-thanksgiving-eve-party-w-robin-burnett-abby-lane"
-  },
-  {
-    "band": "Cisco Paler-Large",
-    "venue": "Aurora Brewing Co. (King Ferry)",
-    "date": "2026-11-21",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.brewaurora.com/events"
-  },
-  {
-    "band": "Raedwald Howland-Bolton",
-    "venue": "Aurora Brewing Co. (King Ferry)",
-    "date": "2026-11-28",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.brewaurora.com/events"
-  },
-  {
-    "band": "Micheal Lucey",
-    "venue": "Aurora Brewing Co. (King Ferry)",
-    "date": "2026-12-05",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://www.brewaurora.com/events"
-  },
-  {
     "band": "Dave Merkli (Dark Ascent release)",
     "venue": "Aurora Brewing Co. (King Ferry)",
     "date": "2026-12-19",
@@ -1375,51 +808,6 @@
     "genre": "Live Music",
     "price": "Free",
     "link": "https://www.brewaurora.com/events"
-  },
-  {
-    "band": "Max Childs & Louiston",
-    "venue": "Argos Warehouse",
-    "date": "2026-11-19",
-    "time": "7:30 PM",
-    "genre": "Live Music",
-    "price": "$10 advance / $15 door",
-    "link": "https://www.argosinn.com/public-events"
-  },
-  {
-    "band": "Drew Kiddoo & the Blackouts",
-    "venue": "Bike Bar",
-    "date": "2026-11-19",
-    "time": "7:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://bikebarithaca.com/"
-  },
-  {
-    "band": "TiTi Chickapea w/ Hank Roberts and Richie Stearns",
-    "venue": "Bike Bar",
-    "date": "2026-11-21",
-    "time": "7:00 PM",
-    "genre": "Folk",
-    "price": "See Details",
-    "link": "https://bikebarithaca.com/"
-  },
-  {
-    "band": "Mark Maynard & Friends",
-    "venue": "Bike Bar",
-    "date": "2026-11-25",
-    "time": "7:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://bikebarithaca.com/"
-  },
-  {
-    "band": "Cayuga Blue Notes",
-    "venue": "Garrett's Brewing Company",
-    "date": "2026-11-20",
-    "time": "5:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://garrettsbrewing.com/events"
   },
   {
     "band": "KT Tunstall",
@@ -1431,33 +819,6 @@
     "link": "https://thesmith.org/events-list/kt-tunstall-live/"
   },
   {
-    "band": "Scott Adams",
-    "venue": "Solera Tap House",
-    "date": "2026-11-20",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.solerataphouse.com/events"
-  },
-  {
-    "band": "Pat Carlineo and Friends",
-    "venue": "Solera Tap House",
-    "date": "2026-11-27",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.solerataphouse.com/events"
-  },
-  {
-    "band": "Dan the Sax Man (Barrel Tree Lighting)",
-    "venue": "Montezuma Winery",
-    "date": "2026-11-28",
-    "time": "4:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://cayugawinetrail.com/events/winery-events/barrel-tree-lighting-ceremony"
-  },
-  {
     "band": "John Simon & Mark Rust Holiday Show",
     "venue": "North Presbyterian Church (Elmira)",
     "date": "2026-12-18",
@@ -1465,42 +826,6 @@
     "genre": "Live Music",
     "price": "Donation (benefit for Family Reading Partnership of Chemung County)",
     "link": "https://johnsimonmusic.com/event/6799428/786965968/john-simon-mark-rust-holiday-show"
-  },
-  {
-    "band": "Brent Bond",
-    "venue": "F2T Kitchen & Bar",
-    "date": "2026-11-21",
-    "time": "7:00 PM",
-    "genre": "Acoustic",
-    "price": "See Details",
-    "link": "https://flxmusic247.com/flx_event/live-music-41-lakefront-f2t-lounge-26/"
-  },
-  {
-    "band": "Jon Lamanna",
-    "venue": "F2T Kitchen & Bar",
-    "date": "2026-11-28",
-    "time": "7:00 PM",
-    "genre": "Acoustic",
-    "price": "See Details",
-    "link": "https://flxmusic247.com/flx_event/live-music-41-lakefront-f2t-lounge-27/"
-  },
-  {
-    "band": "London McDaniel & Lava (Jazz & Blues Night)",
-    "venue": "5 & Dime",
-    "date": "2026-11-19",
-    "time": "7:00 PM",
-    "genre": "Jazz/Swing",
-    "price": "See Details",
-    "link": "https://flxmusic247.com/flx_event/london-mcdaniel-lava-jazz-blues-night-3-4-3-5-4-2-2-6-3/"
-  },
-  {
-    "band": "London McDaniel & Lava (Jazz & Blues Night)",
-    "venue": "5 & Dime",
-    "date": "2026-12-03",
-    "time": "7:00 PM",
-    "genre": "Jazz/Swing",
-    "price": "See Details",
-    "link": "https://flxmusic247.com/flx_event/london-mcdaniel-lava-jazz-blues-night-3-4-3-5-4-2-2-5-3/"
   },
   {
     "band": "Ani DiFranco",
@@ -1539,69 +864,6 @@
     "link": "https://www.surf-renegades.com/where-we-re-playing/"
   },
   {
-    "band": "The Chris O'Leary Band with Owen Eichensehr",
-    "venue": "Steuben Brewing Company",
-    "date": "2026-11-21",
-    "time": "4:00 PM",
-    "genre": "Blues",
-    "price": "See Details",
-    "link": "https://www.steubenbrewingcompany.com/events"
-  },
-  {
-    "band": "Tony Holiday featuring Laura Chavez & Jad Tariq",
-    "venue": "Steuben Brewing Company",
-    "date": "2026-12-05",
-    "time": "4:00 PM",
-    "genre": "Blues",
-    "price": "See Details",
-    "link": "https://www.steubenbrewingcompany.com/events"
-  },
-  {
-    "band": "Ken Campbell",
-    "venue": "F2T Kitchen & Bar",
-    "date": "2026-11-20",
-    "time": "7:00 PM",
-    "genre": "Acoustic",
-    "price": "See Details",
-    "link": "https://flxmusic247.com/flx_event/live-music-41-lakefront-f2t-lounge-25/"
-  },
-  {
-    "band": "Evan Dillon",
-    "venue": "F2T Kitchen & Bar",
-    "date": "2026-11-27",
-    "time": "7:00 PM",
-    "genre": "Acoustic",
-    "price": "See Details",
-    "link": "https://flxmusic247.com/flx_event/live-music-41-lakefront-f2t-lounge-8/"
-  },
-  {
-    "band": "Lone Gonzo (5th Beaujolais Nouveau Fete)",
-    "venue": "Geneva On The Lake",
-    "date": "2026-11-19",
-    "time": "5:30 PM",
-    "genre": "Live Music",
-    "price": "Ticketed - see Details",
-    "link": "https://flxmusic247.com/flx_event/lone-gonzo-5th-beaujolais-nouveau-fete-click-for-ticket-link/"
-  },
-  {
-    "band": "Matt Herrmann (Holiday Happy Hour)",
-    "venue": "Brewery Ardennes",
-    "date": "2026-11-27",
-    "time": "5:00 PM",
-    "genre": "Jazz/Holiday",
-    "price": "See Details",
-    "link": "https://flxmusic247.com/flx_event/brewery-ardennes-jazz-happy-hour-16-3/"
-  },
-  {
-    "band": "Lone Gonzo (Holiday Happy Hour)",
-    "venue": "Brewery Ardennes",
-    "date": "2026-12-04",
-    "time": "5:00 PM",
-    "genre": "Jazz/Holiday",
-    "price": "See Details",
-    "link": "https://flxmusic247.com/flx_event/brewery-ardennes-jazz-happy-hour-16-2/"
-  },
-  {
     "band": "Calya & Gonzo (Holiday Happy Hour)",
     "venue": "Brewery Ardennes",
     "date": "2026-12-11",
@@ -1618,15 +880,6 @@
     "genre": "Jazz/Holiday",
     "price": "See Details",
     "link": "https://flxmusic247.com/flx_event/brewery-ardennes-jazz-happy-hour-16-3-2/"
-  },
-  {
-    "band": "Home for the Honky Toni w/ Cast Iron Cowboys & Jackson Cavalier",
-    "venue": "Stone Bend Farm",
-    "date": "2026-11-28",
-    "time": "See Schedule",
-    "genre": "Country",
-    "price": "See Details",
-    "link": "https://www.stonebend.com/about-3-1"
   },
   {
     "band": "Lucinda Williams & Her Band",
@@ -1690,24 +943,6 @@
     "genre": "Roots/Zydeco/Americana",
     "price": "Festival tickets - see Details",
     "link": "https://www.donnathebuffalo.com/tourdates/"
-  },
-  {
-    "band": "Abel Bradshaw & Friends (Kate Rockefeller Gallery Opening)",
-    "venue": "South Hill Cider",
-    "date": "2026-11-21",
-    "time": "5:30 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.southhillcider.com/events/2026/11/21/kate-rockefeller-gallery-opening"
-  },
-  {
-    "band": "Freight the Band",
-    "venue": "Brookton's Market",
-    "date": "2026-11-21",
-    "time": "6:00 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.bandsintown.com/v/10169573-brookton's-market"
   },
   {
     "band": "Rev Ezra",
@@ -1776,7 +1011,7 @@
     "band": "Bob Keefe and the Surf Renegades",
     "venue": "Myers Park (Lansing)",
     "date": "2027-07-08",
-    "time": "6:00 PM",
+    "time": "6:30 PM",
     "genre": "Surf Rock",
     "price": "See Details",
     "link": "https://www.surf-renegades.com/where-we-re-playing/"
@@ -1827,15 +1062,6 @@
     "link": "https://www.tixr.com/groups/center4art/events/avi-kaplan-down-the-divine-tour-with-special-guest-jaguar-sun-214675"
   },
   {
-    "band": "The Rongo Band (Community Concert Series)",
-    "venue": "South Hill Cider",
-    "date": "2026-12-03",
-    "time": "5:30 PM",
-    "genre": "Live Music",
-    "price": "See Details",
-    "link": "https://www.southhillcider.com/events"
-  },
-  {
     "band": "MADD DADDY",
     "venue": "South Hill Cider",
     "date": "2026-12-10",
@@ -1857,7 +1083,7 @@
     "band": "Loveday & the Soiree",
     "venue": "South Hill Cider",
     "date": "2027-01-09",
-    "time": "5:00 PM",
+    "time": "5:30 PM",
     "genre": "Live Music",
     "price": "See Details",
     "link": "https://www.southhillcider.com/events"
@@ -1899,24 +1125,6 @@
     "link": "https://www.solerataphouse.com/events"
   },
   {
-    "band": "JD Blues Band",
-    "venue": "WeBe Brewing Company",
-    "date": "2026-11-21",
-    "time": "6:00 PM",
-    "genre": "Blues",
-    "price": "See Details",
-    "link": "https://flxmusic247.com/flx_event/live-music-webe-brewing-12/"
-  },
-  {
-    "band": "Isaac Sharp (Local First Fest Holiday Shopping Market)",
-    "venue": "Hopshire Farm and Brewery",
-    "date": "2026-11-22",
-    "time": "1:00 PM",
-    "genre": "Live Music",
-    "price": "Free",
-    "link": "https://hopshire.com/events/"
-  },
-  {
     "band": "Live and Let Die: A Symphonic Tribute to Paul McCartney",
     "venue": "Smith Opera House",
     "date": "2027-04-09",
@@ -1924,5 +1132,698 @@
     "genre": "Rock/Tribute",
     "price": "Ticketed - see Details",
     "link": "https://thesmith.org/events-list/live-and-let-die-a-symphonic-tribute-to-paul-mccartney/"
+  },
+  {
+    "band": "Rose & the Bros (Holiday Dance)",
+    "venue": "Bike Bar",
+    "date": "2026-12-13",
+    "time": "5:30 PM",
+    "genre": "Live Music",
+    "price": "$15 door",
+    "link": "https://bikebarithaca.com/"
+  },
+  {
+    "band": "Plan-Z with Zaun Marshburn",
+    "venue": "Bike Bar",
+    "date": "2027-01-30",
+    "time": "7:00 PM",
+    "genre": "Jazz",
+    "price": "See Details",
+    "link": "https://bikebarithaca.com/"
+  },
+  {
+    "band": "Ringworm w/ Praun, No End & Necrotize",
+    "venue": "Liquid State Brewing Company",
+    "date": "2026-12-06",
+    "time": "5:30 PM",
+    "genre": "Metal",
+    "price": "$15 advance / $20 day of show",
+    "link": "https://www.liquidstatebeer.com/event-details-registration/ringworm-w-praun-no-end-necrotize"
+  },
+  {
+    "band": "Max Childs Holiday Special",
+    "venue": "Liquid State Brewing Company",
+    "date": "2026-12-18",
+    "time": "7:00 PM",
+    "genre": "Live Music",
+    "price": "$15 advance / $20 day of show",
+    "link": "https://www.liquidstatebeer.com/upcoming-events"
+  },
+  {
+    "band": "Johnny Dowd Band w/ Hot Model Organ Trio",
+    "venue": "Liquid State Brewing Company",
+    "date": "2026-12-27",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "$10",
+    "link": "https://www.liquidstatebeer.com/upcoming-events"
+  },
+  {
+    "band": "John Simon & Meander (Little Red Wagon Holiday Craft Bazaar)",
+    "venue": "Triphammer Marketplace",
+    "date": "2026-12-12",
+    "time": "12:00 PM",
+    "genre": "Folk",
+    "price": "Free",
+    "link": "https://johnsimonmusic.com/calendar"
+  },
+  {
+    "band": "Bob Keefe and the Surf Renegades",
+    "venue": "Garrett's Brewing Company",
+    "date": "2027-01-08",
+    "time": "5:00 PM",
+    "genre": "Surf Rock",
+    "price": "See Details",
+    "link": "https://www.surf-renegades.com/where-we-re-playing/"
+  },
+  {
+    "band": "Bob Keefe and the Surf Renegades",
+    "venue": "Scale House Brewery",
+    "date": "2027-07-22",
+    "time": "6:00 PM",
+    "genre": "Surf Rock",
+    "price": "See Details",
+    "link": "https://www.surf-renegades.com/where-we-re-playing/"
+  },
+  {
+    "band": "Bob Keefe and the Surf Renegades (Penn Yan Fall Festival)",
+    "venue": "Penn Yan Fall Festival",
+    "date": "2027-10-02",
+    "time": "11:00 AM",
+    "genre": "Surf Rock",
+    "price": "See Details",
+    "link": "https://www.surf-renegades.com/where-we-re-playing/"
+  },
+  {
+    "band": "Delaney Brothers Bluegrass Christmas",
+    "venue": "Homer Center for the Arts",
+    "date": "2026-12-20",
+    "time": "2:00 PM",
+    "genre": "Bluegrass",
+    "price": "Ticketed - see Details",
+    "link": "https://www.tixr.com/groups/center4art/events/delaney-brothers-bluegrass-christmas-214455"
+  },
+  {
+    "band": "Live Dead & Brothers",
+    "venue": "Homer Center for the Arts",
+    "date": "2027-04-07",
+    "time": "8:00 PM",
+    "genre": "Rock",
+    "price": "Ticketed - see Details",
+    "link": "https://www.tixr.com/groups/center4art/events/live-dead-brothers-perform-the-music-of-grateful-dead-allman-bros--213000"
+  },
+  {
+    "band": "Evan Dillon",
+    "venue": "Ryan Vineyards",
+    "date": "2026-12-13",
+    "time": "3:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ryanvineyards.com/event-details-registration/music-by-evan-dillon"
+  },
+  {
+    "band": "Pat & Friends",
+    "venue": "Ryan Vineyards",
+    "date": "2026-12-20",
+    "time": "3:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ryanvineyards.com/event-details-registration/music-by-pat-friends"
+  },
+  {
+    "band": "Jesse Collins Quartet",
+    "venue": "Aurora Brewing Co. (King Ferry)",
+    "date": "2026-12-11",
+    "time": "5:00 PM",
+    "genre": "Jazz",
+    "price": "Free",
+    "link": "https://www.brewaurora.com/events"
+  },
+  {
+    "band": "Levi and the Wranglers",
+    "venue": "Aurora Brewing Co. (King Ferry)",
+    "date": "2026-12-12",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.brewaurora.com/events"
+  },
+  {
+    "band": "Charlie Coughlin",
+    "venue": "Aurora Brewing Co. (King Ferry)",
+    "date": "2026-12-26",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.brewaurora.com/events"
+  },
+  {
+    "band": "Caleb Liber",
+    "venue": "Bright Leaf Vineyard",
+    "date": "2026-12-11",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.brightleafvineyard.com/food-music"
+  },
+  {
+    "band": "Jim E Leggs Trio",
+    "venue": "Bright Leaf Vineyard",
+    "date": "2026-12-18",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.brightleafvineyard.com/food-music"
+  },
+  {
+    "band": "Rev Ezra (New Year's Eve Celebration)",
+    "venue": "South Hill Cider",
+    "date": "2026-12-31",
+    "time": "5:30 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://www.southhillcider.com/events/2026/12/31/new-years-eve-celebration-with-rev-ezra-south-hill-cider"
+  },
+  {
+    "band": "Richie Stearns & Friends",
+    "venue": "South Hill Cider",
+    "date": "2027-01-14",
+    "time": "5:30 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://www.southhillcider.com/events/2025/10/30/richie-stearns-at-south-hill-ciders-re78w"
+  },
+  {
+    "band": "Evan Horne",
+    "venue": "South Hill Cider",
+    "date": "2027-01-16",
+    "time": "5:30 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://www.southhillcider.com/events/2027/1/16/evan-horne-south-hill-cider"
+  },
+  {
+    "band": "Stratcat Willie and the Strays",
+    "venue": "Two Goats Brewing",
+    "date": "2026-12-18",
+    "time": "5:00 PM",
+    "genre": "Blues",
+    "price": "Free",
+    "link": "https://twogoatsbrewing.com/music-events"
+  },
+  {
+    "band": "Brett Beardslee (Holiday Party)",
+    "venue": "Two Goats Brewing",
+    "date": "2026-12-19",
+    "time": "4:30 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://twogoatsbrewing.com/music-events"
+  },
+  {
+    "band": "ONE NIGHT OF QUEEN: A Tribute Performed By Gary Mullen & The Works",
+    "venue": "Smith Opera House",
+    "date": "2027-04-18",
+    "time": "8:00 PM",
+    "genre": "Rock",
+    "price": "Ticketed - on sale Dec 11",
+    "link": "https://thesmith.org/events-list/one-night-of-queen/"
+  },
+  {
+    "band": "The Arcade - Live Music Tribute To The 80's",
+    "venue": "del Lago Resort & Casino",
+    "date": "2027-01-02",
+    "time": "8:00 PM",
+    "genre": "Tribute",
+    "price": "Ticketed",
+    "link": "https://dellagoresort.com/entertainment/"
+  },
+  {
+    "band": "Stephen Pearcy: The Legendary Voice Of RATT",
+    "venue": "del Lago Resort & Casino",
+    "date": "2027-02-20",
+    "time": "8:00 PM",
+    "genre": "Rock",
+    "price": "Ticketed",
+    "link": "https://dellagoresort.com/entertainment/"
+  },
+  {
+    "band": "Dylan Doyle Band",
+    "venue": "Steuben Brewing Company",
+    "date": "2026-12-12",
+    "time": "4:00 PM",
+    "genre": "Blues/Rock",
+    "price": "See Details",
+    "link": "https://www.steubenbrewingcompany.com/events"
+  },
+  {
+    "band": "John Bolger",
+    "venue": "Steuben Brewing Company",
+    "date": "2026-12-19",
+    "time": "4:00 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://www.steubenbrewingcompany.com/events"
+  },
+  {
+    "band": "Brody Schenk",
+    "venue": "Steuben Brewing Company",
+    "date": "2026-12-26",
+    "time": "4:00 PM",
+    "genre": "Acoustic",
+    "price": "See Details",
+    "link": "https://www.steubenbrewingcompany.com/events"
+  },
+  {
+    "band": "Jon Lamanna",
+    "venue": "Grist Iron Brewing Company",
+    "date": "2026-12-11",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.gristironbrewing.com/events-live-music"
+  },
+  {
+    "band": "Meg Williams",
+    "venue": "Grist Iron Brewing Company",
+    "date": "2026-12-18",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.gristironbrewing.com/events-live-music"
+  },
+  {
+    "band": "Cisco PL and The Soul Benders",
+    "venue": "Grist Iron Brewing Company",
+    "date": "2026-12-19",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.gristironbrewing.com/events-live-music"
+  },
+  {
+    "band": "Madd Daddy w/ Maddy Walsh",
+    "venue": "Garrett's Brewing Company",
+    "date": "2026-12-11",
+    "time": "7:00 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://garrettsbrewing.com/events"
+  },
+  {
+    "band": "Sock Hop Sunday with TOiVO",
+    "venue": "Garrett's Brewing Company",
+    "date": "2026-12-13",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://garrettsbrewing.com/events"
+  },
+  {
+    "band": "Working Folks String Band",
+    "venue": "Garrett's Brewing Company",
+    "date": "2026-12-18",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://garrettsbrewing.com/events"
+  },
+  {
+    "band": "Pine Cliff Bishop",
+    "venue": "Garrett's Brewing Company",
+    "date": "2026-12-26",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://garrettsbrewing.com/events"
+  },
+  {
+    "band": "Venissa Santi 3rio with Rosa Pullman",
+    "venue": "Argos Warehouse",
+    "date": "2026-12-10",
+    "time": "6:30 PM",
+    "genre": "Jazz",
+    "price": "$10 (suggested)",
+    "link": "https://www.argosinn.com/public-events"
+  },
+  {
+    "band": "Whistlin' Dyl & Spice Rack",
+    "venue": "Argos Warehouse",
+    "date": "2026-12-17",
+    "time": "7:30 PM",
+    "genre": "Live Music",
+    "price": "$10 (suggested)",
+    "link": "https://www.argosinn.com/public-events"
+  },
+  {
+    "band": "The New Planets (New Year's Gala 2027)",
+    "venue": "Argos Warehouse",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "genre": "Psychedelic",
+    "price": "$50 advance / $60 door",
+    "link": "https://www.argosinn.com/public-events"
+  },
+  {
+    "band": "Date Night (New Year's Gala 2027)",
+    "venue": "Bar Argos",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "genre": "Bossa Nova Jazz",
+    "price": "$50 advance / $60 door",
+    "link": "https://www.argosinn.com/public-events"
+  },
+  {
+    "band": "Zack Knewstub Trio with Owen Erickson & Peter Chwazik (New Year's Gala 2027)",
+    "venue": "Bar Argos",
+    "date": "2026-12-31",
+    "time": "10:45 PM",
+    "genre": "Jazz",
+    "price": "$50 advance / $60 door",
+    "link": "https://www.argosinn.com/public-events"
+  },
+  {
+    "band": "Ken Campbell",
+    "venue": "F2T Kitchen & Bar",
+    "date": "2026-12-11",
+    "time": "7:00 PM",
+    "genre": "Acoustic",
+    "price": "See Details",
+    "link": "https://flxmusic247.com/flx_event/live-music-41-lakefront-f2t-lounge-25-2/"
+  },
+  {
+    "band": "Sam Nitsch",
+    "venue": "F2T Kitchen & Bar",
+    "date": "2026-12-12",
+    "time": "7:00 PM",
+    "genre": "Acoustic",
+    "price": "See Details",
+    "link": "https://flxmusic247.com/flx_event/live-music-41-lakefront-f2t-lounge-26/"
+  },
+  {
+    "band": "Jon Lamanna",
+    "venue": "F2T Kitchen & Bar",
+    "date": "2026-12-18",
+    "time": "7:00 PM",
+    "genre": "Acoustic",
+    "price": "See Details",
+    "link": "https://flxmusic247.com/flx_event/live-music-41-lakefront-f2t-lounge-27-2-2/"
+  },
+  {
+    "band": "Rocko Dorsey",
+    "venue": "F2T Kitchen & Bar",
+    "date": "2026-12-19",
+    "time": "7:00 PM",
+    "genre": "Acoustic",
+    "price": "See Details",
+    "link": "https://flxmusic247.com/flx_event/live-music-41-lakefront-f2t-lounge-22-2/"
+  },
+  {
+    "band": "Nate Michaels",
+    "venue": "Red Brick Pub (Seneca Falls)",
+    "date": "2026-12-11",
+    "time": "7:00 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://flxmusic247.com/flx_event/nate-michaels-97/"
+  },
+  {
+    "band": "Sam Nitsch",
+    "venue": "Red Brick Pub (Seneca Falls)",
+    "date": "2026-12-18",
+    "time": "7:00 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://flxmusic247.com/flx_event/sam-nitsch-73/"
+  },
+  {
+    "band": "River Lynch",
+    "venue": "Krooked Tusker Distillery",
+    "date": "2026-12-12",
+    "time": "2:00 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://flxmusic247.com/flx_event/river-lynch-65/"
+  },
+  {
+    "band": "JAY",
+    "venue": "Krooked Tusker Distillery",
+    "date": "2026-12-19",
+    "time": "2:00 PM",
+    "genre": "Live Music",
+    "price": "See Details",
+    "link": "https://flxmusic247.com/flx_event/jay-7/"
+  },
+  {
+    "band": "Craig Snyder Fusion Trio",
+    "venue": "Microclimate Wine Bar",
+    "date": "2026-12-12",
+    "time": "7:00 PM",
+    "genre": "Jazz",
+    "price": "See Details",
+    "link": "https://flxmusic247.com/flx_event/craig-snyder-fusion-trio/"
+  },
+  {
+    "band": "River Lynch",
+    "venue": "Ventosa Vineyards",
+    "date": "2026-12-23",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Patrick Motto",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-01-27",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "JD Blues Band",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-02-10",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Milestone",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-02-17",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Swamp Road Jukes Duo",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-02-24",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Frank Madonia",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-03-03",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Rosewood Station",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-03-17",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Tom Chamberlain",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-03-31",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Liam Alone",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-04-07",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Mystic Twangers",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-04-14",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Jim Scala",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-04-21",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Just Joe",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-05-12",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Nate Michaels",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-05-26",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Mystic Stew",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-06-02",
+    "time": "See Schedule",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Just Joe",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-07-07",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Mystic Twangers",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-07-14",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Rosewood Station",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-07-21",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Liam Alone",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-07-28",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Nate Michaels",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-08-11",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Rosewood Station",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-09-01",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Jim Scala",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-09-08",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Just Joe",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-09-29",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Mystic Twangers",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-10-06",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Nate Michaels",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-10-20",
+    "time": "6:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Just Joe",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-12-01",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Tom Chamberlain",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-12-08",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
+  },
+  {
+    "band": "Nate Michaels",
+    "venue": "Ventosa Vineyards",
+    "date": "2027-12-29",
+    "time": "5:00 PM",
+    "genre": "Live Music",
+    "price": "Free",
+    "link": "https://www.ventosavineyards.com/events"
   }
 ]

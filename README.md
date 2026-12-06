@@ -1672,9 +1672,128 @@ Followed bands beyond John Simon, Surf Renegades and Donna the Buffalo got one c
 ### Pruned shows keep their artist (November 19, 2026)
 
 Pruning a past show no longer drops its artist from the "All bands/artists" list. New file
-**rtists.json** (flat array of names, like ollowed-bands.json) holds every artist whose shows have
+**artists.json** (flat array of names, like followed-bands.json) holds every artist whose shows have
 been pruned; script.js merges it into the band list alongside current shows and followed bands. It was
 seeded with 343 artists recovered from the git history of shows.json (trailing event labels such as
 "(Halloween Party)" stripped, and talks/series/festival titles left out). The scheduled refresh's prune
 step now adds each pruned show's artist here and never removes names. These artists aren't searched
-individually (only ollowed-bands.json is) and don't count as "new performers" in the header.
+individually (only followed-bands.json is) and don't count as "new performers" in the header.
+### Scheduled refresh (December 6, 2026)
+
+**Pruned:** 87 past shows (everything dated before Dec 6); their performers were added to
+`artists.json` (77 new names, trailing event labels stripped and multi-act bills split). **Header
+history for Dec 6:** 77 added / 88 deleted / 4 new performers. The Nov 8-19 history entries were
+dropped (older than 14 days). Also repaired two characters in the "Pruned shows keep their artist"
+note above that had been garbled into control codes (`artists.json`, `followed-bands.json`).
+
+**Corrections (per the venue's own page):** Two Goats' Brett Beardslee is **Dec 19, 4:30 PM** at its
+Holiday Party (not Dec 18; removed and re-added). Start times fixed to 5:30 PM per South Hill Cider's
+events JSON for Cielle (Dec 11), Max Moses (Dec 19) and Loveday & the Soiree (Jan 9). Surf Renegades'
+Myers Park show (Jul 8, 2027) is now 6:30 PM per their calendar.
+
+**Added (77):**
+- **Ventosa Vineyards** posted its Wednesday lineup through Dec 2027
+  (https://www.ventosavineyards.com/events): 27 new dates from River Lynch (Dec 23) through Nate Michaels
+  (Dec 29, 2027). Times follow the page's seasonal rule: 5 PM Nov-May, 6 PM Jul-Oct, and "See Schedule"
+  for Mystic Stew on Jun 2 (the page's summer/winter switch is only "around June"). flxmusic247 lists Cami
+  Clune for Dec 23, but Ventosa's own page says River Lynch.
+- **Liquid State:** Ringworm w/ Praun, No End & Necrotize (Dec 6), Max Childs Holiday Special (Dec 18),
+  Johnny Dowd Band w/ Hot Model Organ Trio (Dec 27). Each event page was opened for its time.
+- **Bike Bar:** Rose & the Bros holiday dance (Sun Dec 13, 5:30 PM, $15) and Plan-Z with Zaun Marshburn
+  (Sat Jan 30).
+- **Homer Center** (iCal feed): Delaney Brothers Bluegrass Christmas (Dec 20, 2 PM) and Live Dead &
+  Brothers (Apr 7, 2027).
+- **Ryan Vineyards:** Evan Dillon (Dec 13) and Pat & Friends (Dec 20), both 3 PM.
+- **Aurora King Ferry:** Jesse Collins Quartet (Dec 11), Levi and the Wranglers (Dec 12), Charlie
+  Coughlin (Dec 26), all 5 PM.
+- **Bright Leaf:** Caleb Liber (Dec 11) and Jim E Leggs Trio (Dec 18), both 5 PM.
+- **South Hill Cider:** Rev Ezra NYE (Dec 31), Richie Stearns & Friends (Jan 14), Evan Horne (Jan 16).
+- **Two Goats:** Stratcat Willie and the Strays (Dec 18).
+- **Smith Opera House:** One Night of Queen with Gary Mullen & The Works (Apr 18, 2027; its own event
+  page confirms it).
+- **del Lago:** The Arcade, an 80s tribute (Jan 2), and Stephen Pearcy of RATT (Feb 20).
+- **Steuben:** Dylan Doyle Band (Dec 12), John Bolger (Dec 19, a public taproom show this time), Brody
+  Schenk (Dec 26).
+- **Grist Iron:** Jon Lamanna (Dec 11), Meg Williams (Dec 18), Cisco PL and The Soul Benders (Dec 19).
+- **Garrett's** (garrettsbrewing.com/events): Madd Daddy w/ Maddy Walsh (Dec 11), Sock Hop Sunday with
+  TOiVO (Dec 13), Working Folks String Band (Dec 18), Pine Cliff Bishop (Dec 26).
+- **Argos** (argosinn.com/public-events): Venissa Santi 3rio with Rosa Pullman (Dec 10) and Whistlin'
+  Dyl & Spice Rack (Dec 17) at the Warehouse. New Year's Gala 2027: The New Planets (Warehouse, 9 PM),
+  plus Date Night (9 PM) and the Zack Knewstub Trio (10:45 PM) at Bar Argos.
+- **F2T** (from flxmusic247 event pages): Ken Campbell (Dec 11), Sam Nitsch (Dec 12), Jon Lamanna
+  (Dec 18), Rocko Dorsey (Dec 19).
+- **John Simon** (followed): John Simon & Meander at the Little Red Wagon Holiday Craft Bazaar (Dec 12,
+  noon, Triphammer Marketplace).
+- **Surf Renegades** (followed), 2027 dates: Garrett's (Jan 8), Scale House (Jul 22), and the Penn Yan
+  Fall Festival (Oct 2).
+- **New venues from flxmusic247's event feed:** Nate Michaels (Dec 11) and Sam Nitsch (Dec 18) at Red
+  Brick Pub; River Lynch (Dec 12) and JAY (Dec 19) at Krooked Tusker; Craig Snyder Fusion Trio (Dec 12)
+  at Microclimate.
+
+**New venues:**
+- **Triphammer Marketplace** (2255 N Triphammer Rd, Ithaca). No music calendar; relies on performers'
+  calendars.
+- **Penn Yan Fall Festival** (Main St, Penn Yan; geocoded to Main Street). Relies on Surf Renegades'
+  calendar.
+- **Red Brick Pub (Seneca Falls)** (57 Fall St). Its schedule is Facebook-only
+  (facebook.com/p/Red-Brick-Pub-100064472928203/), so it relies on flxmusic247. **Browser-required.**
+- **Krooked Tusker Distillery** (10303 County Route 76, Hammondsport). Facebook-only
+  (facebook.com/krookedtusker/); relies on flxmusic247. **Browser-required.**
+- **Microclimate Wine Bar** (38 Linden St, Geneva). Facebook-only (facebook.com/MicroclimateWineBar/);
+  relies on flxmusic247. **Browser-required.**
+
+**flxmusic247 data source:** the site's calendar widget no longer renders, but its event feed works
+(slowly; allow a couple of minutes):
+`https://flxmusic247.com/wp-json/stec/v2/get/events/<start YYYY-MM-DD>/<end YYYY-MM-DD>`. Each event's
+`permalink` is its own event page.
+
+**New followed performers** (2+ venues in the data): **Rev Ezra** (Finger Lakes Cider House, South Hill
+Cider), **Mystic Twangers** (Solera, Ventosa), **Sam Nitsch** (Scale House, F2T, Red Brick Pub) and
+**Madd Daddy** (South Hill Cider, Garrett's). No own calendar URLs found yet.
+
+**Browser-checked:**
+- Bike Bar: screenshot read. Sing Sea Shanties and Winter Village (no named acts) skipped.
+- Boar's Nest 414: no December section yet.
+- State Theatre: unchanged; Nutcracker, Tig Notaro, Taste of Ireland and Alison Roman skipped.
+- Liquid State: Load More used. Trivia, comedy, storytelling, karaoke, jams and the DJ-led NYE party
+  skipped.
+- John Simon: calendar plus turbo-stream page 2.
+- Surf Renegades.
+- Muranda: no list posted.
+- Homer Hops: December unchanged; January not posted yet.
+- Ryan Vineyards.
+- Aurora King Ferry: Squarespace GetItemsByMonth API, Dec-Feb.
+- Abandon: no named acts.
+- Bright Leaf.
+- South Hill Cider: Squarespace JSON.
+- Hangar: unchanged; Hallmark improv musical skipped.
+- Homer Center: iCal read via curl. Altan and Martin Barre are still not in the feed and were left in.
+- Six Mile Creek: the page itself renders empty; its embedded Google Calendar
+  (`f5fa52f2...@group.calendar.google.com`) was read through its iCal feed and has nothing upcoming.
+- Also checked in the browser: Two Goats, Ventosa, Hopshire (unchanged through Feb 17), Night Eagle
+  (unchanged), Smith, del Lago, Solera (unchanged), Stone Bend (unchanged), Steuben, Grist Iron, Argos,
+  Donna the Buffalo's tour page (no new local dates).
+- Fetched: Garrett's, Brewery Ardennes (only unnamed "Jingle Jazz" nights), Lucky Hare in both Hector and
+  Watkins Glen (no named acts), Atwater (karaoke and an art opening only), Auburn Public Theater (no new
+  music), Hazlitt (comedy only), Buttonwood (food and wine events), the Montezuma family's events page
+  (no music), and Geneva On The Lake (Christmas dinner; no performer named on its own page).
+
+**Skipped:**
+- Cast Iron Cowboys at Argos: listed as "Friday, December 19th", but Dec 19, 2026 is a Saturday, and the
+  band's site doesn't confirm the date.
+- Trevor Hall at Homer: the iCal has a Jan 18, 2027 entry whose text still says "December 4", and Tixr
+  blocked a check.
+- Homer's "Christmas Live in CNY!" and the Village Jingle: not marked as concerts.
+- Hopshire's singer/songwriter night and blues jam.
+- Dave Richman at Geneva On The Lake (Dec 25): the event page is a reused jazz-brunch page.
+- Out of scope: Surf Renegades' Crooked Mouth (Endicott), Manlius, Birdhouse (Honeoye) and "Quarry
+  Springs Winery" (still unconfirmed). Also outside the lakes this app covers, so left out:
+  flxmusic247's Naples, Canandaigua, Honeoye, Williamson and Weedsport listings.
+
+**Could not be read:**
+- **Scale House:** Cloudflare "Verify you are human" check, not bypassed; existing entries left as-is.
+- **Little Venice:** Facebook only. Surf Renegades still lists Dec 12.
+- **Bandsintown:** blocked by Cloudflare in the browser, so Brookton's Market and Finger Lakes Cider
+  House (Bandsintown-only sources) weren't re-checked.
+- Followed bands beyond John Simon, Radio London/Yardvarks (via his calendar), Surf Renegades and Donna
+  the Buffalo got three combined web searches, which found nothing new, plus the venue pass.

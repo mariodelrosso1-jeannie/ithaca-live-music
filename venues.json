@@ -528,5 +528,30 @@
     "address": "Myers Rd, Lansing, NY 14882",
     "lat": 42.537572,
     "lng": -76.5463311
+  },
+  "Triphammer Marketplace": {
+    "address": "2255 N Triphammer Rd, Ithaca, NY 14850",
+    "lat": 42.479909,
+    "lng": -76.4807595
+  },
+  "Penn Yan Fall Festival": {
+    "address": "Main Street, Penn Yan, NY 14527",
+    "lat": 42.6667271,
+    "lng": -77.05727
+  },
+  "Red Brick Pub (Seneca Falls)": {
+    "address": "57 Fall St, Seneca Falls, NY 13148",
+    "lat": 42.9101565,
+    "lng": -76.7965502
+  },
+  "Krooked Tusker Distillery": {
+    "address": "10303 County Route 76, Hammondsport, NY 14840",
+    "lat": 42.4906791,
+    "lng": -77.1901311
+  },
+  "Microclimate Wine Bar": {
+    "address": "38 Linden St, Geneva, NY 14456",
+    "lat": 42.8672368,
+    "lng": -76.9835279
   }
 }
