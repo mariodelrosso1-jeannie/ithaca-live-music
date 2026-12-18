@@ -1800,9 +1800,17 @@ Cider), **Mystic Twangers** (Solera, Ventosa), **Sam Nitsch** (Scale House, F2T,
 
 ### Scheduled refresh (December 18, 2026)
 
+**Follow-up (second Dec 18 pass, merged on top of the run above):** added **Radio London with A Twist** at
+**Lifelong Ithaca** (May 14, 2027, 6 PM; Lifelong's 75th-birthday sock hop, from John Simon's calendar page 3)
+and registered **Lifelong Ithaca** (119 W Court St, Ithaca) as a new venue; it has no music calendar of its own
+and relies on John Simon's calendar. Fixed Stratcat Willie at Two Goats (Dec 18) to **6:00 PM**, per Two Goats'
+own event feed. Donna the Buffalo's tour page did render in the browser: no new dates in the area (Homer
+Jan 23 and GrassRoots Jul 22-25 already listed). The flxmusic247 feed returned 503/timeouts on this pass.
+The header total for Dec 18 is now 62 added.
+
 **Pruned:** 51 past shows (everything dated before Dec 18). Their performers were added to `artists.json`
 (35 new names; trailing event labels stripped, and bills like "X w/ Y" split). **Header history for
-Dec 18:** 61 added / 53 deleted / 5 new performers. The Dec 6 entry stays, since it's less than 14 days old.
+Dec 18:** 62 added / 53 deleted / 5 new performers. The Dec 6 entry stays, since it's less than 14 days old.
 
 **Corrections (per the venue's own page):** Smith Opera House moved Michael Mayo from Feb 7 to **Mar 25,
 2027, 7:30 PM** (the Grammys caused the reschedule). The old entry was removed and the new date added.

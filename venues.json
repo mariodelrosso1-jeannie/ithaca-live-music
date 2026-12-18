@@ -578,5 +578,10 @@
     "address": "221 S Geneva St, Ithaca, NY 14850",
     "lat": 42.4375388,
     "lng": -76.5001864
+  },
+  "Lifelong Ithaca": {
+    "address": "119 W Court St, Ithaca, NY 14850",
+    "lat": 42.4421059,
+    "lng": -76.5002655
   }
 }

@@ -957,7 +957,7 @@
     "band": "Stratcat Willie and the Strays",
     "venue": "Two Goats Brewing",
     "date": "2026-12-18",
-    "time": "5:00 PM",
+    "time": "6:00 PM",
     "genre": "Blues",
     "price": "Free",
     "link": "https://twogoatsbrewing.com/music-events"
@@ -1897,5 +1897,14 @@
     "genre": "The Band Tribute",
     "price": "Ticketed",
     "link": "https://www.auburnpublictheater.org/events/the-the-band-band"
+  },
+  {
+    "band": "Radio London with A Twist (Lifelong 75th Birthday Sock Hop)",
+    "venue": "Lifelong Ithaca",
+    "date": "2027-05-14",
+    "time": "6:00 PM",
+    "genre": "Oldies/Rock",
+    "price": "See Details",
+    "link": "https://johnsimonmusic.com/calendar"
   }
 ]

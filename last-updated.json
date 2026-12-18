@@ -1,10 +1,10 @@
 {
   "date": "2026-12-18",
-  "added": 61,
+  "added": 62,
   "removed": 53,
   "performers": 5,
   "history": [
     { "date": "2026-12-06", "added": 77, "removed": 88, "performers": 4 },
-    { "date": "2026-12-18", "added": 61, "removed": 53, "performers": 5 }
+    { "date": "2026-12-18", "added": 62, "removed": 53, "performers": 5 }
   ]
 }
