@@ -553,5 +553,30 @@
     "address": "38 Linden St, Geneva, NY 14456",
     "lat": 42.8672368,
     "lng": -76.9835279
+  },
+  "Moondog's Lounge": {
+    "address": "24 State St, Auburn, NY 13021",
+    "lat": 42.9318231,
+    "lng": -76.568261
+  },
+  "Big aLICe Brewing (Geneva)": {
+    "address": "4180 NY-14, Geneva, NY 14456 (road-level coordinates, exact street address not separately geocoded)",
+    "lat": 42.8638685,
+    "lng": -76.9840204
+  },
+  "Birdseye Hollow Farm & Distillery": {
+    "address": "8398 County Road 96, Hammondsport, NY 14840 (village-level coordinates, exact address not separately geocoded)",
+    "lat": 42.4079347,
+    "lng": -77.2236302
+  },
+  "Rhizo Remedy": {
+    "address": "6 Ovid St, Seneca Falls, NY 13148",
+    "lat": 42.9098968,
+    "lng": -76.7960312
+  },
+  "McGraw House": {
+    "address": "221 S Geneva St, Ithaca, NY 14850",
+    "lat": 42.4375388,
+    "lng": -76.5001864
   }
 }

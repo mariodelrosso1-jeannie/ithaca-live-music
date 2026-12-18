@@ -1797,3 +1797,115 @@ Cider), **Mystic Twangers** (Solera, Ventosa), **Sam Nitsch** (Scale House, F2T,
   House (Bandsintown-only sources) weren't re-checked.
 - Followed bands beyond John Simon, Radio London/Yardvarks (via his calendar), Surf Renegades and Donna
   the Buffalo got three combined web searches, which found nothing new, plus the venue pass.
+
+### Scheduled refresh (December 18, 2026)
+
+**Pruned:** 51 past shows (everything dated before Dec 18). Their performers were added to `artists.json`
+(35 new names; trailing event labels stripped, and bills like "X w/ Y" split). **Header history for
+Dec 18:** 61 added / 53 deleted / 5 new performers. The Dec 6 entry stays, since it's less than 14 days old.
+
+**Corrections (per the venue's own page):** Smith Opera House moved Michael Mayo from Feb 7 to **Mar 25,
+2027, 7:30 PM** (the Grammys caused the reschedule). The old entry was removed and the new date added.
+Liquid State's Dec 27 Johnny Dowd show is now billed as "Johnny Dowd Band w/ Model Bottle Camino" (it was
+"w/ Hot Model Organ Trio"). Both changes count in the header totals.
+
+**Added (60):**
+- **Hopshire** (19, from its own events API
+  `https://hopshire.com/wp-json/tribe/events/v1/events?start_date=YYYY-MM-DD&per_page=50&page=N`): Friday
+  6 PM shows Jan 8 to May 28, 2027. Acts: Cielle on Solid Ground, Loveday & the Soiree, Prime Mover,
+  Notorious Stringbusters, Sarah Noell, Stacey & the Copycats, Scratched Vinyl, The Tarps, 3 Stone Fire,
+  Metasequoia, Lurlene, Jeremiah Craig, Livers, Technicolor Trailer Park, Madd Daddy, Wise Bones, Richman &
+  the Poorboys, Motherwort and Go Gone. The feed gives Livers (Apr 16) an 8:00 AM start, which is surely a
+  typo, so its time is "See Schedule". The month view only shows part of this, so use the API.
+- **Liquid State:** The Newman Brothers PG EXTREME Show (Jan 9), Irish Sessions with Six Mile Craic
+  (Jan 10), Shaftwax (Jan 16), Amber Martin & The Fruit Stand w/ Bluegrass Alley (Jan 23; Bluegrass Alley
+  is followed) and Marjorine w/ John Bueno (Jan 31). Each "More info" panel was opened for its time.
+- **Smith Opera House:** Rochester Philharmonic Orchestra (Jan 22), Margaret Harper & Joe Hayward Duo
+  (Winter Cabaret Series, Jan 23), Michael Mayo (Mar 25) and The Syracuse Orchestra (May 2).
+- **State Theatre:** Mr. Brock of Modest Mouse w/ Kevin Morby (Mar 15) and Lyle Lovett and His Small Large
+  Band (May 7).
+- **del Lago:** Richard Marx (Feb 19) and Sawyer Brown (Apr 2).
+- **South Hill Cider** (Squarespace `?format=json`): Travis Knapp (Jan 7) and Tractor Family (Jan 21),
+  both in the Community Concert Series.
+- **John Simon** (followed; calendar plus turbo-stream page 2): Yardvarks and Friends at the McGraw House
+  (Jan 30), The Yardvarks at La Tourelle (Feb 5), and John Simon & Friends at La Tourelle (Mar 19).
+- **Grist Iron:** Josh Ketchum (Dec 26) and The Ende Brothers (NYE, Dec 31).
+- **Steuben:** Eli Flynn & The Everymen (New Year's Eve Bash, Dec 31, 4 PM).
+- **Scale House:** Ben Bart (Dec 19).
+- **Abandon:** Mike Kedley with AJ Noto (Dec 19, 3-6 PM).
+- **Auburn Public Theater:** The The Band Band (Apr 3, 2027).
+- **From flxmusic247's event feed, at venues already tracked:** Pat & Tony (Dec 18) and Dave Peterson
+  (Dec 19) at Keg & Barrel. John Bolger (Dec 18), Joan De Garamo (Dec 19) and Chris Eckert (Dec 31) at
+  Kookalaroc's. Richman and the Poor Boys at La Tourelle (Dec 18). Ric Robertson (Dec 19) and Pat
+  Harrington + Owen Eichensehr (Dec 26) at Weis. Annie & Marley at Fall Street (Dec 19). River Lynch at
+  WeBe (Dec 19). Stone Cold Sober at Landon's (Dec 19).
+- **From flxmusic247, at new venues:** Mark Doyle & The Maniacs (Dec 19) and Psychedelic Sushi (Dec 26)
+  at Moondog's Lounge. The Other Side of Normal at Big aLICe (Dec 18). Fresh Vintage (Dec 19) and River
+  Lynch (Dec 20) at Birdseye Hollow. The Ende Brothers at Rhizo Remedy (Dec 19).
+
+**New venues:**
+- **Moondog's Lounge** (24 State St, Auburn). No own calendar found; relies on flxmusic247.
+- **Big aLICe Brewing (Geneva)** (4180 NY-14, Geneva; geocoded to road level). Relies on flxmusic247.
+- **Birdseye Hollow Farm & Distillery** (8398 County Road 96, Hammondsport; geocoded to the village).
+  Relies on flxmusic247.
+- **Rhizo Remedy** (6 Ovid St, Seneca Falls). Relies on flxmusic247.
+- **McGraw House** (221 S Geneva St, Ithaca). A senior residence that hosts monthly community concerts;
+  relies on John Simon's calendar.
+
+**New followed performers** (each now at 2+ venues): **The Ende Brothers** (Grist Iron, Rhizo Remedy),
+**The Other Side of Normal** (Ventosa, Big aLICe), **Sarah Noell** (South Hill Cider, Hopshire), **John
+Bolger** (Steuben, Kookalaroc's) and **Richman and the Poor Boys** (La Tourelle, and Hopshire as "Richman &
+the Poorboys"). No own calendar URLs found yet.
+
+**Browser-checked:**
+- Bike Bar: screenshot read; unchanged.
+- Boar's Nest 414: still no December or later section; its Special Events page is empty.
+- State Theatre: Tig Notaro, Taste of Ireland and Alison Roman skipped.
+- Liquid State: the list ended without a Load More button. Karaoke, jams, Bluegrass Night (no named act),
+  comedy, trivia, Camping Trip! The Musical, bingo, Astronomy On Tap and NYE skipped.
+- John Simon: calendar plus page 2.
+- Surf Renegades: unchanged.
+- Muranda: no list posted.
+- Homer Hops: December unchanged; January empty.
+- Ryan Vineyards: unchanged.
+- Aurora King Ferry: December unchanged; Jan-Mar has only trivia (GetItemsByMonth API).
+- Abandon, Bright Leaf (unchanged).
+- Hangar: unchanged; the Hallmark improv musical skipped.
+- Scale House: rendered without an age prompt this time. The full list showed no "Next Events" button.
+  The weekly Hector Open Mic was skipped.
+- Six Mile Creek: the page renders empty; its Google Calendar iCal has nothing after Oct 1.
+- Also checked in the browser: Two Goats (matches), Grist Iron and Ventosa (lineup unchanged).
+
+**Fetched:**
+- Homer Center iCal via curl: unchanged. Altan and Martin Barre are still missing from the feed and were
+  left in.
+- South Hill Cider JSON, and flxmusic247's event feed for Dec 18 to Mar 31.
+- Garrett's: unchanged. Its NYE party names no act.
+- Night Eagle: unchanged.
+- Argos, Solera, Brewery Ardennes ("Jingle Jazz", no act named), Stone Bend ("Touring bands tba" on
+  Feb 19, skipped), del Lago and Smith.
+- Auburn Public Theater: a DJ Swiftie dance party, open mic and sing-along skipped.
+- Wagner, Hazlitt and Lucky Hare: no music.
+
+**Skipped:**
+- Trevor Hall at Homer: the Jan 18, 2027 iCal entry still says "December 4", and Tixr didn't confirm
+  the date.
+- Cast Iron Cowboys at Argos: still listed for "Friday, December 19th", but Dec 19 is a Saturday.
+- The Yardvarks at Longview (Dec 31): a party at a residential facility for residents' families.
+- Death by Disco at del Lago (Dec 31): listed as a group package.
+- "Yule Rock" at Moondog's: an event name, not an act.
+- Scale House's Noon Year's Eve "Local Favorites": no act named.
+- Hopshire's 80s Prom Night, Dan Forsyth's singer/songwriter night and the blues jam.
+- flxmusic247's two conflicts were left as each venue's own page has them: Brett Beardslee at Two Goats
+  is Dec 19 (flxmusic247 says Dec 18), and Ventosa's Dec 23 act is River Lynch (flxmusic247 says Cami
+  Clune).
+- Out of scope, as before: Farmington, Canandaigua, Bloomfield, Honeoye, Weedsport and Port Byron
+  listings.
+
+**Could not be read:**
+- **Little Venice:** Facebook only. Surf Renegades lists no new dates there.
+- **Donna the Buffalo's tour page:** script-rendered, and returned no dates via plain fetch.
+- **Bandsintown:** not re-tried (it was blocked by Cloudflare last run), so Brookton's Market and Finger
+  Lakes Cider House weren't re-checked. Their sites' /events URLs return 404.
+- Other followed bands were covered only through the venue calendars and the flxmusic247 feed, with no
+  individual searches.
