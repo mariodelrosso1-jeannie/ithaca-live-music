@@ -1917,3 +1917,40 @@ the Poorboys"). No own calendar URLs found yet.
   Lakes Cider House weren't re-checked. Their sites' /events URLs return 404.
 - Other followed bands were covered only through the venue calendars and the flxmusic247 feed, with no
   individual searches.
+
+### Scheduled refresh (December 24, 2026)
+
+**Pruned:** 47 past shows (everything before Dec 24). Their performers went into `artists.json` (25 new
+names; event labels stripped, "Mike Kedley with AJ Noto" split). **Removed (source dropped it):** Plan-Z
+with Zaun Marshburn (Bike Bar, Jan 30). Bike Bar's rewritten "Shows & Events" list no longer includes it.
+**Header history for Dec 24:** 6 added / 48 deleted / 0 new performers. The Dec 6 history entry was dropped
+(older than 14 days).
+
+**Added (6):**
+- **Bike Bar:** Tronach (Irish music session), Jan 5, 2027 (the page's "Events start at 7pm").
+- **Steuben** (Squarespace `?format=json`): Sutton String Band (Jan 16), Daniel McMahon (Jan 23) and Aaron
+  Lipp (Jan 30), all 4 PM.
+- **From flxmusic247's event feed (it worked this run), at venues already tracked:** Dave Richman at Geneva
+  On The Lake's Christmas Day Dinner (Dec 25, 2 PM) and The Dean's List at Watershed Brewing (Dec 26, 5 PM).
+  The feed's other listings were out of scope (Farmington, Bloomfield, Honeoye, Canandaigua-area venues) or
+  already listed.
+
+**New venues / performers:** none.
+
+**Browser-checked:** Bike Bar (screenshot), Boar's Nest 414 (still nothing after November 2026), State
+Theatre (unchanged), Liquid State (unchanged; the NYE Spectacular is a multi-act DJ party, skipped), John
+Simon (pages 1-2, unchanged; Longview still skipped), Surf Renegades (unchanged), Homer Hops (nothing posted
+for late December), Ryan Vineyards ("No events at the moment"), Abandon and Bright Leaf (nothing new; Bright
+Leaf is closed in January), Hangar (only The Jokers of Magic, a magic show, and Glenn Miller, already
+listed), Muranda (no list), Scale House (Elfsight list read by scrolling; unchanged), Smith, del Lago, Argos,
+Auburn Public Theater, Stone Bend, Ventosa, Night Eagle and Donna the Buffalo's tour page (no new local
+dates).
+
+**Fetched:** Homer Center iCal (unchanged; Trevor Hall still skipped), Six Mile Creek iCal (nothing
+upcoming), Aurora King Ferry `GetItemsByMonth` (only Charlie Coughlin Dec 26, already listed), Hopshire's
+events API (unchanged), and the Squarespace feeds for Two Goats, Grist Iron, Garrett's, Steuben, Solera and
+South Hill Cider (only Steuben had new music). Garrett's NYE party still names no act.
+
+**Could not be read:** Little Venice (Facebook only) and Bandsintown (not re-tried; blocked before), so
+Brookton's Market and Finger Lakes Cider House weren't re-checked. Other followed bands got a combined web
+search plus the venue pass, with nothing new.
